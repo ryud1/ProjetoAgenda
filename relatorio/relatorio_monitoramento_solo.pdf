@@ -1,0 +1,696 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R] /Count 15 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 900 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 775.89 Tm (UNIVERSIDADE DO VALE DO ITAJAI) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 738.89 Tm (ESCOLA DO MAR, CIENCIA E TECNOLOGIA) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 706.89 Tm (CURSO DE BACHARELADO EM CIENCIA DA COMPUTACAO) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 674.89 Tm (PROJETO DE SISTEMAS EMBARCADOS) Tj ET
+BT /F2 15.50 Tf 1 0 0 1 56.00 640.89 Tm (SISTEMA EMBARCADO DE MONITORAMENTO DE UMIDADE DO SOLO COM) Tj ET
+BT /F2 15.50 Tf 1 0 0 1 56.00 622.89 Tm (ESP32 E INTERFACE WEB INDEPENDENTE) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 591.89 Tm (por) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 569.72 Tm (<Nome do Autor 1>) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 547.54 Tm (<Nome do Autor 2>) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 525.37 Tm (<Nome do Autor 3>) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 503.19 Tm (Itajai \(SC\), junho de 2026) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1252 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (UNIVERSIDADE DO VALE DO ITAJAI) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 730.89 Tm (ESCOLA DO MAR, CIENCIA E TECNOLOGIA) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 698.89 Tm (CURSO DE BACHARELADO EM CIENCIA DA COMPUTACAO) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 666.89 Tm (PROJETO DE SISTEMAS EMBARCADOS) Tj ET
+BT /F2 15.50 Tf 1 0 0 1 56.00 632.89 Tm (SISTEMA EMBARCADO DE MONITORAMENTO DE UMIDADE DO SOLO COM) Tj ET
+BT /F2 15.50 Tf 1 0 0 1 56.00 614.89 Tm (ESP32 E INTERFACE WEB INDEPENDENTE) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 583.89 Tm (por) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 561.72 Tm (<Nome do Autor 1>) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 539.54 Tm (<Nome do Autor 2>) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 517.37 Tm (<Nome do Autor 3>) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 495.19 Tm (Relatorio apresentado como requisito parcial da disciplina Projeto de Sistemas) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 481.02 Tm (Embarcados do Curso de Bacharelado em Ciencia da Computacao para analise e aprovacao.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 458.84 Tm (Professor Responsavel: Paulo Roberto Valim) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 436.67 Tm (Itajai \(SC\), junho de 2026) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1399 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (SUMARIO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 736.89 Tm (1 INTRODUCAO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 714.72 Tm (1.1 Definicao do problema) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 692.54 Tm (1.2 Solucoes existentes) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 670.37 Tm (1.3 Solucao proposta) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 648.19 Tm (1.4 Mercado) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 626.02 Tm (1.5 Analise de viabilidade) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 603.84 Tm (2 PROJETO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 581.67 Tm (2.1 Visao geral) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 559.49 Tm (2.2 Premissas) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 537.32 Tm (2.3 Analise de requisitos) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 515.14 Tm (2.4 Arquitetura de hardware) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 492.97 Tm (2.5 Arquitetura de software) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 470.79 Tm (2.6 Lista de materiais) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 448.62 Tm (3 DESENVOLVIMENTO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 426.44 Tm (3.1 Implementacao) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 404.27 Tm (3.2 Verificacao) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 382.09 Tm (3.3 Resultados) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 359.92 Tm (4 CONSIDERACOES FINAIS / CONCLUSOES) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 337.74 Tm (REFERENCIAS) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 5423 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (1 INTRODUCAO) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 730.89 Tm (1.1 DEFINICAO DO PROBLEMA) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 704.89 Tm (A manutencao adequada da umidade do solo e uma atividade simples em aparencia, mas) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 690.72 Tm (sujeita a erros frequentes em ambientes domesticos, hortas escolares, pequenos viveiros) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 676.54 Tm (e cultivos de baixo porte. A decisao de regar uma planta costuma ser tomada por) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 662.37 Tm (observacao visual, toque superficial do substrato ou por rotinas fixas, como "regar) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 648.19 Tm (todos os dias". Esses metodos podem causar dois problemas opostos: falta de agua, que) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 634.02 Tm (prejudica o desenvolvimento da planta, ou excesso de irrigacao, que favorece) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 619.84 Tm (apodrecimento de raizes, desperdicio de agua e maior ocorrencia de fungos.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 597.67 Tm (O problema ganha relevancia quando se considera que a agricultura e atividades) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 583.49 Tm (relacionadas ao cultivo sao grandes usuarias de agua. A FAO informa que a agricultura) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 569.32 Tm (responde, em media, por aproximadamente 70% das retiradas globais de agua doce, e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 555.14 Tm (destaca que praticas de irrigacao mais eficientes sao essenciais para reduzir pressao) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 540.97 Tm (sobre recursos hidricos \(FAO, 2017\). Embora o presente prototipo seja voltado a uma) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 526.79 Tm (escala domestica e educacional, o principio de monitorar a umidade antes de irrigar esta) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 512.62 Tm (alinhado a praticas de manejo racional da agua.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 490.44 Tm (Em pequenos cultivos, o usuario normalmente nao possui instrumentos para medir a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 476.27 Tm (condicao hidrica do solo. Sensores profissionais, controladores de irrigacao e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 462.09 Tm (plataformas de automacao comercial existem, mas podem ter custo elevado, dependem de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 447.92 Tm (aplicativos proprietarios, exigem contas em nuvem ou nao sao adequados para uso) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 433.74 Tm (didatico. Tambem ha solucoes simples, como medidores analogicos de solo e o sistema) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 419.57 Tm (Irrigas da Embrapa, que demonstram a utilidade de indicar a necessidade de irrigacao,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 405.39 Tm (mas nem sempre oferecem uma interface digital acessivel por rede local ou pela web) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 391.22 Tm (\(EMBRAPA, 2026\).) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 369.04 Tm (Assim, a dor identificada e a dificuldade de obter uma indicacao objetiva, barata e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 354.87 Tm (independente de plataformas fechadas sobre a necessidade de rega. O publico-alvo inicial) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 340.69 Tm (inclui estudantes de sistemas embarcados, pessoas que cultivam plantas em apartamentos e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 326.52 Tm (casas, pequenos produtores de mudas, hortas comunitarias e laboratorios didaticos que) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 312.34 Tm (desejam demonstrar aquisicao de dados, comunicacao sem fio e interface web.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 284.17 Tm (1.2 SOLUCOES EXISTENTES) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 258.17 Tm (Foram identificadas solucoes comerciais e tecnicas que resolvem parte do problema:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 235.99 Tm (- Medidores analogicos de umidade do solo: produtos simples, normalmente sem alimentacao) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 222.99 Tm (  externa, com haste inserida no solo e escala visual. Sao baratos, mas exigem leitura) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 209.99 Tm (  local e manual.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 196.99 Tm (- Sensores de umidade com modulos resistivos: comuns em kits Arduino, possuem baixo) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 183.99 Tm (  custo, mas os eletrodos metalicos entram em contato direto com o solo e tendem a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 170.99 Tm (  oxidar com o tempo, reduzindo confiabilidade.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 157.99 Tm (- Sensores capacitivos de umidade: medem variacao capacitiva associada a umidade do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 144.99 Tm (  substrato, com trilhas protegidas por mascara e menor exposicao a corrosao. Requerem) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 131.99 Tm (  calibracao, mas sao mais adequados para uso prolongado.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 118.99 Tm (- Solucoes comerciais de monitoramento de plantas: incluem sensores com Bluetooth ou Wi-) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 105.99 Tm (  Fi e aplicativos moveis. Geralmente oferecem boa experiencia ao usuario, mas podem) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 92.99 Tm (  depender de aplicativo proprietario, cadastro em nuvem e maior custo.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 79.99 Tm (- Controladores de irrigacao inteligentes: produtos voltados a jardins e sistemas de) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (4) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 5793 >>
+stream
+BT /F1 10.50 Tf 1 0 0 1 56.00 783.89 Tm (  irrigacao, com agendamento e automacao. O custo e a complexidade podem ser excessivos) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 770.89 Tm (  para uma planta individual ou uso didatico.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 757.89 Tm (- Irrigas da Embrapa: sistema de controle de irrigacao baseado em capsula porosa que) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 744.89 Tm (  indica a tensao de agua no solo. E duravel, de custo relativamente baixo e aplicavel a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 731.89 Tm (  hortas e vasos, mas sua leitura e essencialmente local e nao integra, por si so, uma) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 718.89 Tm (  interface web \(EMBRAPA, 2026\).) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 697.89 Tm (Quadro 1 - Comparativo da solucao proposta com solucoes existentes) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 675.72 Tm (| Solucao | Conectividade | Custo estimado | Dependencia de plataforma | Observacao |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 666.00 Tm (| --- | --- | --- | --- | --- |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 656.27 Tm (| Medidor analogico de solo | Nao possui | Baixo | Nenhuma | Requer leitura manual e local |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 646.55 Tm (| Sensor resistivo com Arduino | Opcional | Muito baixo | Nenhuma | Suscetivel a corrosao no solo |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 636.83 Tm (| Sensor capacitivo isolado | Opcional | Baixo | Nenhuma | Requer circuito/controlador externo |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 627.11 Tm (| Sensor comercial para plantas | Bluetooth ou Wi-Fi | Medio a alto | Aplicativo proprietario | Boa usabilidade, menor autonomia de software |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 617.39 Tm (| Controlador inteligente de irrigacao | Wi-Fi | Alto | App/nuvem do fabricante | Focado em irrigacao automatizada |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 607.67 Tm (| Irrigas \(Embrapa\) | Nao possui por padrao | Baixo | Nenhuma | Leitura simples, sem interface web nativa |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 597.95 Tm (| Solucao proposta | Wi-Fi com pagina web | Baixo | Software proprio e aberto | Foco em baixo custo, didatica e independencia |) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 574.23 Tm (1.3 SOLUCAO PROPOSTA) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 548.23 Tm (A solucao proposta e um prototipo de sistema embarcado que monitora periodicamente a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 534.06 Tm (umidade do solo de uma planta e disponibiliza o estado de hidratacao em uma pagina web) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 519.88 Tm (simples. O sistema utiliza um microcontrolador ESP32, escolhido por integrar Wi-Fi,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 505.71 Tm (possuir conversores analogico-digitais e ser amplamente utilizado em ambientes) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 491.53 Tm (educacionais de baixo custo \(ESPRESSIF SYSTEMS, 2025\). O sensor utilizado e do tipo) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 477.36 Tm (capacitivo, por apresentar maior resistencia a corrosao do que sensores resistivos de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 463.18 Tm (hastes expostas.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 441.01 Tm (O funcionamento geral e o seguinte:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 418.83 Tm (1. O sensor capacitivo e inserido no solo proximo a regiao das raizes.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 404.66 Tm (2. O ESP32 realiza leituras analogicas periodicas do sensor.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 390.48 Tm (3. O firmware calcula uma media de amostras para reduzir ruido.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 376.31 Tm (4. O valor bruto e convertido para uma porcentagem aproximada de umidade, conforme) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 362.13 Tm (parametros de calibracao para solo seco e solo umido.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 347.96 Tm (5. O ESP32 transmite os dados via Wi-Fi para um servidor web simplificado usando HTTP.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 333.78 Tm (6. O servidor armazena a ultima leitura recebida e disponibiliza uma pagina online.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 319.61 Tm (7. O usuario acessa a pagina pelo navegador e visualiza se a planta precisa ou nao de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 305.43 Tm (rega.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 283.26 Tm (O diferencial do projeto esta na combinacao de baixo custo, uso de componentes) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 269.08 Tm (acessiveis e autonomia de software. Em vez de depender de aplicativo comercial, conta de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 254.91 Tm (usuario ou servico de nuvem fechado, a solucao usa tecnologias abertas e compreensiveis) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 240.73 Tm (no contexto da disciplina: C/C++ na parte embarcada, Wi-Fi, HTTP e uma interface web) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 226.56 Tm (hospedada em servidor simples.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 198.38 Tm (1.4 MERCADO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 172.38 Tm (O mercado potencial do prototipo pode ser analisado em dois niveis. O primeiro e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 158.21 Tm (domestico e educacional, formado por pessoas que cultivam plantas ornamentais, hortas em) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 144.03 Tm (vasos, jardins pequenos e estudantes que precisam aprender conceitos de instrumentacao,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 129.86 Tm (microcontroladores e comunicacao sem fio. O segundo e de pequenos produtores de mudas,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 115.68 Tm (viveiros e hortas urbanas que podem se beneficiar de uma ferramenta simples de apoio a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 101.51 Tm (decisao de irrigacao.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 79.33 Tm (Dados do CEPEA e do IBRAFLOR indicam que a cadeia brasileira de flores e plantas) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (5) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 3982 >>
+stream
+BT /F1 10.50 Tf 1 0 0 1 56.00 783.89 Tm (ornamentais gerou PIB de R$ 21,23 bilhoes em 2024 e aproximadamente 265 mil empregos) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 769.72 Tm (diretos. O setor envolve milhares de produtores, area cultivada superior a 16 mil) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 755.54 Tm (hectares e grande numero de pontos de venda no varejo \(CEPEA; IBRAFLOR, 2024\). Esses) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 741.37 Tm (dados mostram que existe um ecossistema economico relevante ligado ao cultivo, venda e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 727.19 Tm (manutencao de plantas, no qual solucoes simples de monitoramento podem ter aplicacao.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 705.02 Tm (Como modelo de receita para um produto derivado do prototipo, poderiam ser considerados:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 682.84 Tm (- Venda direta de kit educacional com ESP32, sensor, cabos e manual.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 669.84 Tm (- Venda de modulo montado para uso em vasos e pequenas hortas.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 656.84 Tm (- Prestacao de servico de instalacao e calibracao para pequenos viveiros.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 643.84 Tm (- Distribuicao do software como codigo aberto, com receita associada a hardware, suporte) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 630.84 Tm (  ou treinamento.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 609.84 Tm (Por se tratar de um prototipo academico, a prioridade nao e maximizar receita, mas) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 595.67 Tm (demonstrar viabilidade tecnica, clareza de requisitos e potencial de evolucao para um) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 581.49 Tm (produto de baixo custo.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 553.32 Tm (1.5 ANALISE DE VIABILIDADE) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 527.32 Tm (A solucao e viavel como prova de conceito porque utiliza componentes disponiveis) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 513.14 Tm (comercialmente e ferramentas acessiveis. O ESP32 pode ser programado pela Arduino IDE,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 498.97 Tm (atende ao requisito de uso de C/C++ na parte embarcada e possui conectividade Wi-Fi) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 484.79 Tm (integrada. O sensor capacitivo de umidade e simples de conectar, pois fornece uma saida) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 470.62 Tm (analogica compativel com leitura por ADC. O servidor web pode ser implementado em Python) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 456.44 Tm (usando apenas bibliotecas padrao, dispensando instalacao de frameworks.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 434.27 Tm (A complexidade do projeto e adequada a disciplina porque envolve:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 412.09 Tm (- leitura analogica de sensor;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 399.09 Tm (- filtragem simples por media de amostras;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 386.09 Tm (- calibracao basica;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 373.09 Tm (- decisao por limiar;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 360.09 Tm (- comunicacao sem fio via Wi-Fi;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 347.09 Tm (- protocolo HTTP;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 334.09 Tm (- desenvolvimento de interface web;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 321.09 Tm (- plano de verificacao com requisitos funcionais e nao funcionais.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 300.09 Tm (Os principais riscos tecnicos sao a variacao de leitura do sensor conforme tipo de solo,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 285.92 Tm (a necessidade de calibracao em condicoes reais, a estabilidade da rede Wi-Fi e a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 271.74 Tm (protecao fisica do circuito contra umidade. Esses riscos podem ser controlados com) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 257.57 Tm (calibracao inicial, caixa plastica para o ESP32, uso de cabos adequados e testes em) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 243.39 Tm (diferentes niveis de umidade.) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (6) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 4840 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (2 PROJETO) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 730.89 Tm (2.1 VISAO GERAL) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 704.89 Tm (A Figura 1 apresenta uma visao simplificada da aplicacao proposta.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 682.72 Tm (Figura 1 - Visao geral do sistema) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 657.54 Tm (        Solo / vaso) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 646.07 Tm (            |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 634.59 Tm (            v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 623.12 Tm (+-----------------------+       Wi-Fi / HTTP        +-----------------------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 611.64 Tm (| Sensor capacitivo de  | -------------------------> | Servidor web simples |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 600.16 Tm (| umidade do solo       |                            | Python / rede local  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 588.69 Tm (+-----------------------+                            +-----------------------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 577.21 Tm (            |                                                   |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 565.74 Tm (            v                                                   v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 554.26 Tm (+-----------------------+                            +-----------------------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 542.79 Tm (| ESP32                 |                            | Pagina web no        |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 531.31 Tm (| leitura ADC + Wi-Fi   |                            | navegador do usuario |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 519.84 Tm (+-----------------------+                            +-----------------------+) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 497.36 Tm (O sensor mede uma grandeza eletrica associada a umidade do solo. O ESP32 le esse sinal) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 483.19 Tm (analogico e converte a leitura em uma estimativa percentual. A cada intervalo definido,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 469.01 Tm (o firmware envia uma mensagem em formato JSON ao servidor. O servidor recebe a leitura,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 454.84 Tm (salva o ultimo estado e apresenta ao usuario uma pagina com a porcentagem estimada,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 440.66 Tm (valor bruto do ADC, horario da ultima atualizacao e indicacao textual: "necessita rega") Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 426.49 Tm (ou "umidade adequada".) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 404.31 Tm (A interface foi projetada para ser acessada por navegador, sem instalacao de aplicativo.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 390.14 Tm (Em uma rede local, o usuario acessa o endereco IP do computador ou dispositivo que) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 375.96 Tm (executa o servidor. Em uma evolucao futura, o servidor poderia ser publicado em uma rede) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 361.79 Tm (externa ou substituido por uma aplicacao hospedada em um dispositivo local permanente.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 333.61 Tm (2.2 PREMISSAS) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 307.61 Tm (As principais premissas do projeto sao:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 285.44 Tm (- O ambiente de uso possui rede Wi-Fi 2,4 GHz disponivel.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 272.44 Tm (- O ESP32 esta dentro do alcance do roteador sem fio.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 259.44 Tm (- O sensor capacitivo e alimentado com tensao adequada ao modulo utilizado.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 246.44 Tm (- O solo sera calibrado com dois pontos de referencia: seco e umido.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 233.44 Tm (- O prototipo sera utilizado inicialmente em um vaso ou pequeno recipiente.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 220.44 Tm (- O servidor web sera executado em computador conectado a mesma rede do ESP32.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 207.44 Tm (- O usuario possui acesso a um navegador web em computador ou smartphone.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 194.44 Tm (- O circuito eletronico ficara protegido de respingos e contato direto com agua.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 181.44 Tm (- A decisao de rega sera indicativa, nao acionando bomba automaticamente nesta versao.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 168.44 Tm (- O projeto prioriza baixo custo, didatica e independencia de plataformas fechadas.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 141.44 Tm (2.3 ANALISE DE REQUISITOS) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 111.44 Tm (Requisitos funcionais) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 89.44 Tm (- RF01: o sistema deve realizar leituras periodicas do sensor de umidade do solo.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 76.44 Tm (- RF02: o sistema deve calcular uma media de amostras para reduzir oscilacoes de) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (7) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 5322 >>
+stream
+BT /F1 10.50 Tf 1 0 0 1 56.00 783.89 Tm (  leitura.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 770.89 Tm (- RF03: o sistema deve converter o valor bruto do sensor em uma estimativa percentual de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 757.89 Tm (  umidade.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 744.89 Tm (- RF04: o sistema deve classificar a condicao do solo como "necessita rega" ou "umidade) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 731.89 Tm (  adequada".) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 718.89 Tm (- RF05: o sistema deve transmitir os dados de leitura por Wi-Fi para um servidor web.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 705.89 Tm (- RF06: o servidor deve receber leituras em formato JSON por endpoint HTTP.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 692.89 Tm (- RF07: o servidor deve disponibilizar uma pagina web para consulta pelo usuario.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 679.89 Tm (- RF08: a pagina web deve atualizar periodicamente as informacoes exibidas.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 666.89 Tm (- RF09: a pagina web deve informar quando a ultima leitura estiver desatualizada.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 653.89 Tm (- RF10: o sistema deve permitir ajuste dos parametros de calibracao e limiar no codigo.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 628.89 Tm (Requisitos nao funcionais) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 606.89 Tm (- RNF01: o sistema sera prototipado no microcontrolador ESP32.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 593.89 Tm (- RNF02: o sistema sera prototipado em uma placa de desenvolvimento ESP32 DevKit ou) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 580.89 Tm (  equivalente.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 567.89 Tm (- RNF03: o codigo da aplicacao embarcada sera escrito em linguagem C/C++.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 554.89 Tm (- RNF04: sera utilizado o ambiente de desenvolvimento Arduino IDE ou derivado) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 541.89 Tm (  compativel.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 528.89 Tm (- RNF05: o prototipo devera custar no maximo R$ 100,00 em componentes principais.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 515.89 Tm (- RNF06: o prototipo devera consumir no maximo 300 mA durante operacao com Wi-Fi ativo.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 502.89 Tm (- RNF07: o prototipo devera ter massa aproximada inferior a 150 g, desconsiderando vaso) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 489.89 Tm (  e solo.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 476.89 Tm (- RNF08: o prototipo devera ter soma das dimensoes fisicas inferior a 300 mm para o) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 463.89 Tm (  conjunto eletronico principal.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 450.89 Tm (- RNF09: o tempo entre uma leitura do ESP32 e a atualizacao da pagina devera ser) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 437.89 Tm (  inferior a 20 segundos em rede local estavel.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 424.89 Tm (- RNF10: a comunicacao devera usar protocolos abertos, como Wi-Fi, HTTP e JSON.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 411.89 Tm (- RNF11: a solucao nao devera exigir aplicativo comercial de terceiros.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 398.89 Tm (- RNF12: o servidor web devera poder ser executado com bibliotecas padrao da linguagem) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 385.89 Tm (  Python.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 360.89 Tm (Regras de negocio) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 338.89 Tm (- RN01: se a umidade estimada for menor que o limiar configurado, a pagina devera) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 325.89 Tm (  indicar que a planta necessita de rega.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 312.89 Tm (- RN02: se a umidade estimada for igual ou superior ao limiar configurado, a pagina) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 299.89 Tm (  devera indicar que a umidade esta adequada.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 286.89 Tm (- RN03: se nenhuma leitura for recebida por periodo superior ao tempo maximo) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 273.89 Tm (  configurado, a pagina devera indicar que os dados estao desatualizados.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 260.89 Tm (- RN04: o sistema devera armazenar ao menos a ultima leitura valida recebida.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 247.89 Tm (- RN05: a decisao de rega devera ser apresentada como recomendacao ao usuario, sem) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 234.89 Tm (  acionamento automatico de atuadores nesta versao.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 207.89 Tm (2.4 ARQUITETURA DE HARDWARE) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 181.89 Tm (A arquitetura de hardware e composta pelos seguintes blocos:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 159.71 Tm (- ESP32 DevKit: unidade de processamento, aquisicao analogica e comunicacao Wi-Fi.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 146.71 Tm (- Sensor capacitivo de umidade do solo: elemento de medicao inserido no substrato.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 133.71 Tm (- Fonte de alimentacao USB 5 V: alimenta a placa ESP32 durante desenvolvimento.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 120.71 Tm (- Cabos jumper: conectam alimentacao, referencia GND e sinal analogico.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 107.71 Tm (- Caixa ou suporte plastico: protege a placa contra contato direto com agua.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 86.71 Tm (Diagrama de blocos de hardware:) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (8) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 4782 >>
+stream
+BT /F3 8.50 Tf 1 0 0 1 56.00 780.89 Tm (+------------------+       Sinal analogico       +----------------------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 769.41 Tm (| Sensor capacitivo| ---------------------------> | ADC do ESP32 GPIO34 |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 757.94 Tm (| VCC, GND, AOUT   |                              |                      |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 746.46 Tm (+------------------+                              +----------+-----------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 734.99 Tm (                                                              |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 723.51 Tm (                                                              v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 712.04 Tm (                                                   +----------+-----------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 700.56 Tm (                                                   | Processamento local |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 689.09 Tm (                                                   | Media + calibracao  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 677.61 Tm (                                                   +----------+-----------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 666.14 Tm (                                                              |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 654.66 Tm (                                                              v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 643.19 Tm (                                                   +----------+-----------+) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 631.71 Tm (                                                   | Radio Wi-Fi ESP32   |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 620.24 Tm (                                                   +----------------------+) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 597.76 Tm (Conexoes previstas:) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 575.59 Tm (| Sensor capacitivo | ESP32 DevKit | Funcao |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 565.87 Tm (| --- | --- | --- |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 556.15 Tm (| VCC | 3V3 ou 5V conforme modulo | Alimentacao do sensor |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 546.43 Tm (| GND | GND | Referencia eletrica |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 536.71 Tm (| AOUT | GPIO34 | Entrada analogica ADC |) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 518.99 Tm (O GPIO34 foi escolhido por ser uma entrada analogica do ESP32. A leitura analogica do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 504.81 Tm (ESP32 e sensivel a variacoes de alimentacao, ruido e caracteristicas do sensor, por isso) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 490.64 Tm (o projeto preve media de amostras e calibracao. Os valores de referencia de solo seco e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 476.46 Tm (solo umido devem ser obtidos experimentalmente antes da apresentacao final.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 448.29 Tm (2.5 ARQUITETURA DE SOFTWARE) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 422.29 Tm (A arquitetura de software possui dois componentes: firmware embarcado e servidor web.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 396.11 Tm (Firmware embarcado) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 374.11 Tm (O firmware executado no ESP32 e responsavel por:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 351.94 Tm (- conectar-se a rede Wi-Fi;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 338.94 Tm (- configurar o pino analogico do sensor;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 325.94 Tm (- realizar leituras periodicas;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 312.94 Tm (- calcular a media de amostras;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 299.94 Tm (- converter a leitura em porcentagem aproximada;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 286.94 Tm (- avaliar o limiar de rega;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 273.94 Tm (- enviar JSON ao servidor web por HTTP POST.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 252.94 Tm (Fluxo simplificado do firmware:) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 227.76 Tm (Inicio) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 216.29 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 204.81 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 193.34 Tm (Configurar Serial, Wi-Fi e pino analogico) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 181.86 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 170.39 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 158.91 Tm (Conectar ao roteador) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 147.44 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 135.96 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 124.49 Tm (Laco principal:) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 113.01 Tm (  - ler sensor N vezes) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 101.54 Tm (  - calcular media) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 90.06 Tm (  - converter para porcentagem) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 78.59 Tm (  - comparar com limiar) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (9) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 3810 >>
+stream
+BT /F3 8.50 Tf 1 0 0 1 56.00 783.89 Tm (  - enviar JSON ao servidor) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 772.41 Tm (  - aguardar intervalo) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 745.94 Tm (Servidor web) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 723.94 Tm (O servidor web e implementado em Python com bibliotecas padrao. Ele disponibiliza:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 701.76 Tm (- `GET /`: pagina HTML de visualizacao;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 688.76 Tm (- `POST /api/reading`: recebimento da leitura enviada pelo ESP32;) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 675.76 Tm (- `GET /api/status`: consulta da ultima leitura pela pagina.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 654.76 Tm (Fluxo simplificado do servidor:) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 629.59 Tm (Receber POST /api/reading) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 618.12 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 606.64 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 595.16 Tm (Validar JSON) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 583.69 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 572.21 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 560.74 Tm (Salvar ultima leitura em memoria) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 549.26 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 537.79 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 526.31 Tm (Responder OK ao ESP32) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 514.84 Tm () Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 503.36 Tm (Pagina web:) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 491.89 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 480.41 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 468.94 Tm (Consultar /api/status periodicamente) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 457.46 Tm (  |) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 445.99 Tm (  v) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 434.51 Tm (Atualizar cartao visual com estado da planta) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 412.04 Tm (A interface web utiliza HTML, CSS e JavaScript simples. A atualizacao e feita por) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 397.86 Tm (requisicoes periodicas, permitindo ao usuario acompanhar o estado em tempo quase real) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 383.69 Tm (dentro do intervalo configurado.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 355.51 Tm (2.6 LISTA DE MATERIAIS) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 329.51 Tm (Quadro 2 - Lista de materiais) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 307.34 Tm (| Item | Qtd. | Disponivel | Responsavel\(is\) | Custo estimado |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 297.62 Tm (| --- | ---: | --- | --- | ---: |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 287.90 Tm (| Placa ESP32 DevKit | 1 | A confirmar | Alunos | R$ 35,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 278.18 Tm (| Sensor capacitivo de umidade do solo | 1 | A confirmar | Alunos | R$ 15,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 268.46 Tm (| Cabos jumper macho-femea | 3 a 6 | A confirmar | Alunos | R$ 8,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 258.74 Tm (| Cabo USB para alimentacao/programacao | 1 | Sim | Alunos | R$ 0,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 249.02 Tm (| Caixa plastica ou suporte de protecao | 1 | A confirmar | Alunos | R$ 15,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 239.30 Tm (| Protoboard pequena \(opcional\) | 1 | A confirmar | Alunos | R$ 12,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 229.58 Tm (| Computador para servidor web | 1 | Sim | Alunos | R$ 0,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 219.86 Tm (| Roteador Wi-Fi ou rede local | 1 | Sim | Alunos/instituicao | R$ 0,00 |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 210.14 Tm (| Total estimado | - | - | - | R$ 85,00 |) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 192.42 Tm (Os valores sao estimativas de varejo para componentes comuns no Brasil e devem ser) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 178.24 Tm (atualizados conforme os itens efetivamente adquiridos.) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (10) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 3855 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (3 DESENVOLVIMENTO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 736.89 Tm (Este capitulo descreve a implementacao planejada e os artefatos de software) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 722.72 Tm (disponibilizados junto ao relatorio. Como as medicoes fisicas dependem da montagem do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 708.54 Tm (prototipo e da calibracao no solo escolhido, os resultados experimentais devem ser) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 694.37 Tm (complementados apos os testes presenciais.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 666.19 Tm (3.1 IMPLEMENTACAO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 640.19 Tm (Foram preparados dois componentes de software:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 618.02 Tm (- `codigo/esp32_monitoramento_solo/esp32_monitoramento_solo.ino`: firmware para ESP32 em) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 605.02 Tm (  C/C++ no ambiente Arduino.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 592.02 Tm (- `codigo/servidor_web/server.py`: servidor web simples em Python, sem frameworks) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 579.02 Tm (  externos.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 554.02 Tm (Fluxo de ferramentas) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 532.02 Tm (1. Abrir o arquivo `.ino` na Arduino IDE ou derivado.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 517.84 Tm (2. Instalar o suporte de placas ESP32, caso ainda nao esteja instalado.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 503.67 Tm (3. Selecionar a placa ESP32 Dev Module ou equivalente.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 489.49 Tm (4. Ajustar `WIFI_SSID`, `WIFI_PASSWORD` e `SERVER_URL` no firmware.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 475.32 Tm (5. Enviar o firmware para o ESP32 por USB.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 461.14 Tm (6. Executar o servidor Python no computador da mesma rede.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 446.97 Tm (7. Acessar a pagina web pelo navegador.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 424.79 Tm (Comando previsto para executar o servidor:) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 399.62 Tm (python3 codigo/servidor_web/server.py --host 0.0.0.0 --port 8000) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 377.14 Tm (Exemplo de URL configurada no ESP32:) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 351.97 Tm (const char* SERVER_URL = "http://192.168.0.10:8000/api/reading";) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 325.49 Tm (Trecho representativo do firmware) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 300.49 Tm (int readAverageRaw\(\) {) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 289.02 Tm (  long total = 0;) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 277.54 Tm (  for \(int i = 0; i < SAMPLE_COUNT; i++\) {) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 266.07 Tm (    total += analogRead\(SENSOR_PIN\);) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 254.59 Tm (    delay\(SAMPLE_DELAY_MS\);) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 243.12 Tm (  }) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 231.64 Tm (  return total / SAMPLE_COUNT;) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 220.17 Tm (}) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 208.69 Tm () Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 197.22 Tm (int moisturePercentFromRaw\(int raw\) {) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 185.74 Tm (  int percent = map\(raw, DRY_RAW, WET_RAW, 0, 100\);) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 174.27 Tm (  return constrain\(percent, 0, 100\);) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 162.79 Tm (}) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 140.32 Tm (Esse trecho faz a media de varias amostras e converte o valor bruto em porcentagem. Em) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 126.14 Tm (sensores capacitivos comuns, o valor bruto tende a ser maior em solo seco e menor em) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 111.97 Tm (solo umido, por isso os parametros `DRY_RAW` e `WET_RAW` devem ser calibrados.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 85.79 Tm (Trecho representativo do servidor) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (11) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 5978 >>
+stream
+BT /F3 8.50 Tf 1 0 0 1 56.00 780.89 Tm (def do_POST\(self\):) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 769.41 Tm (    if self.path != "/api/reading":) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 757.94 Tm (        self.send_error\(404, "Endpoint nao encontrado"\)) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 746.46 Tm (        return) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 734.99 Tm () Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 723.51 Tm (    payload = self._read_json\(\)) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 712.04 Tm (    state.update\(payload\)) Tj ET
+BT /F3 8.50 Tf 1 0 0 1 56.00 700.56 Tm (    self._send_json\({"ok": True, "stored": state.latest}\)) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 678.09 Tm (O servidor recebe os dados em JSON, armazena a ultima leitura valida e fornece uma) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 663.91 Tm (pagina para consulta. A abordagem usa bibliotecas padrao do Python, contribuindo para a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 649.74 Tm (independencia de plataformas fechadas.) Tj ET
+BT /F2 11.00 Tf 1 0 0 1 56.00 623.56 Tm (Uso de IA generativa) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 601.56 Tm (O texto do relatorio e os artefatos de codigo foram elaborados com apoio de ferramenta) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 587.39 Tm (de IA generativa, a partir da descricao do projeto e dos requisitos do trabalho. Para) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 573.22 Tm (uso academico, os autores devem revisar, compreender e validar todos os trechos antes da) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 559.04 Tm (entrega e da apresentacao. A parte embarcada permanece em C/C++ e deve ser explicada) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 544.87 Tm (pelos alunos, conforme exigido pela disciplina.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 516.69 Tm (3.2 VERIFICACAO) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 490.69 Tm (O plano de verificacao relaciona cada requisito a um procedimento de teste e criterio de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 476.52 Tm (aceite. A coluna de resultado deve ser preenchida apos a montagem fisica do prototipo.) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 454.34 Tm (| Requisito | Procedimento de verificacao | Criterio de aceite | Resultado |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 444.62 Tm (| --- | --- | --- | --- |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 434.90 Tm (| RF01 | Observar no Serial Monitor a execucao periodica do loop de leitura | Leituras aparecem no intervalo configurado | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 425.18 Tm (| RF02 | Comparar leituras individuais com media calculada | Media usa quantidade de amostras configurada | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 415.46 Tm (| RF03 | Testar sensor em solo seco e umido | Porcentagem varia coerentemente entre 0% e 100% | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 405.74 Tm (| RF04 | Ajustar limiar e simular valores abaixo/acima | Estado muda entre rega necessaria e umidade adequada | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 396.02 Tm (| RF05 | Verificar logs do servidor ao receber POST | Servidor recebe JSON do ESP32 | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 386.30 Tm (| RF06 | Enviar JSON manualmente para `/api/reading` | Servidor responde `ok: true` | Parcial: verificavel por software |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 376.58 Tm (| RF07 | Acessar `GET /` pelo navegador | Pagina principal e carregada | Parcial: verificavel por software |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 366.86 Tm (| RF08 | Observar atualizacao automatica da pagina | Dados mudam sem recarregar manualmente | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 357.14 Tm (| RF09 | Interromper envio do ESP32 | Pagina indica dados desatualizados | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 347.42 Tm (| RF10 | Alterar constantes de calibracao no firmware | Novo comportamento e refletido na leitura | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 337.70 Tm (| RNF01-RNF04 | Conferir placa, linguagem e IDE usados | ESP32, C/C++ e Arduino IDE documentados | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 327.98 Tm (| RNF05 | Somar custos reais dos componentes | Total menor ou igual a R$ 100,00 | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 318.26 Tm (| RNF06 | Medir corrente com multimetro em serie | Corrente menor ou igual a 300 mA | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 308.54 Tm (| RNF09 | Medir tempo entre leitura e atualizacao da pagina | Atualizacao menor que 20 s | A executar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 298.82 Tm (| RNF10-RNF12 | Conferir protocolos e dependencias | Wi-Fi, HTTP, JSON e Python padrao | Parcial: atendido no codigo |) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 281.10 Tm (Testes recomendados:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 258.92 Tm (- Teste de solo seco: deixar o sensor fora do solo ou em substrato seco, registrar valor) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 245.92 Tm (  bruto e percentual.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 232.92 Tm (- Teste de solo umido: umedecer o solo gradualmente, registrar reducao ou aumento do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 219.92 Tm (  valor conforme sensor.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 206.92 Tm (- Teste de limiar: configurar limiar em 35% e verificar se a indicacao de rega aparece) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 193.92 Tm (  abaixo desse valor.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 180.92 Tm (- Teste de rede: desconectar o ESP32 ou encerrar o firmware e verificar aviso de dados) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 167.92 Tm (  desatualizados.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 154.92 Tm (- Teste de usabilidade: acessar a pagina pelo celular e verificar clareza da mensagem.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 56.00 127.92 Tm (3.3 RESULTADOS) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 101.92 Tm (Os resultados experimentais definitivos deverao ser coletados apos a montagem do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 87.75 Tm (prototipo. Para evitar conclusoes sem evidencia fisica, este relatorio apresenta os) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (12) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 1592 >>
+stream
+BT /F1 10.50 Tf 1 0 0 1 56.00 783.89 Tm (resultados esperados e a tabela que deve ser preenchida na demonstracao.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 761.72 Tm (Tabela 1 - Resultados a coletar) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 739.54 Tm (| Experimento | Valor esperado | Valor obtido |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 729.82 Tm (| --- | --- | --- |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 720.10 Tm (| Leitura bruta em solo seco | Proxima ao parametro `DRY_RAW` | A medir |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 710.38 Tm (| Leitura bruta em solo umido | Proxima ao parametro `WET_RAW` | A medir |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 700.66 Tm (| Tempo de atualizacao na pagina | Menor que 20 s | A medir |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 690.94 Tm (| Custo total do prototipo | Menor que R$ 100,00 | A confirmar |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 681.22 Tm (| Corrente com Wi-Fi ativo | Menor que 300 mA | A medir |) Tj ET
+BT /F3 7.20 Tf 1 0 0 1 56.00 671.50 Tm (| Indicacao visual no navegador | Clara e atualizada | A verificar |) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 653.78 Tm (Mesmo antes da montagem, e possivel validar parcialmente a arquitetura de software: o) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 639.60 Tm (servidor web pode ser executado em um computador comum, receber dados JSON simulados e) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 625.43 Tm (atualizar a pagina. A etapa de hardware devera confirmar a faixa real de leitura do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 611.25 Tm (sensor e ajustar os parametros de calibracao.) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (13) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 2539 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (4 CONSIDERACOES FINAIS / CONCLUSOES) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 736.89 Tm (O projeto proposto atende ao objetivo de desenvolver um prototipo de sistema embarcado) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 722.72 Tm (com comunicacao sem fio e interface acessivel ao usuario. A escolha do ESP32 reduz custo) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 708.54 Tm (e complexidade, pois integra processamento, ADC e Wi-Fi em uma unica placa. O sensor) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 694.37 Tm (capacitivo de umidade do solo e adequado ao contexto por apresentar maior resistencia a) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 680.19 Tm (corrosao do que sensores resistivos simples. O servidor web em Python e a pagina) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 666.02 Tm (acessada por navegador reforcam a independencia de aplicativos comerciais.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 643.84 Tm (As principais limitacoes previstas estao relacionadas a calibracao e a variabilidade do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 629.67 Tm (solo. Diferentes substratos podem produzir leituras diferentes para a mesma quantidade) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 615.49 Tm (de agua, exigindo ajuste dos valores de referencia. Alem disso, o prototipo precisa de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 601.32 Tm (protecao fisica contra umidade, pois o ESP32 nao deve ficar exposto a respingos ou) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 587.14 Tm (contato direto com agua.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 564.97 Tm (Como trabalhos futuros, podem ser desenvolvidos: acionamento automatico de bomba por) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 550.79 Tm (rele ou MOSFET, historico de leituras em banco de dados, graficos de umidade ao longo do) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 536.62 Tm (tempo, suporte a multiplas plantas, alimentacao por bateria com modo de baixo consumo,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 522.44 Tm (notificacoes por e-mail ou mensagem e calibracao guiada pela propria interface web.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 500.27 Tm (Conclui-se que a solucao e tecnicamente viavel como prova de conceito para a disciplina,) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 486.09 Tm (apresenta baixo custo estimado e demonstra conceitos relevantes de sistemas embarcados:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 471.92 Tm (sensoriamento, processamento local, comunicacao sem fio, protocolos web e interface com) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 457.74 Tm (usuario.) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (14) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Length 2219 >>
+stream
+BT /F2 15.50 Tf 1 0 0 1 56.00 767.89 Tm (REFERENCIAS) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 736.89 Tm (CEPEA; IBRAFLOR. Relatorio flores e plantas ornamentais: 2024. Piracicaba: Centro de) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 722.72 Tm (Estudos Avancados em Economia Aplicada; Instituto Brasileiro de Floricultura, 2024.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 708.54 Tm (Disponivel em: https://www.cepea.org.br/br/pib-da-cadeia-de-flores-e-plantas-) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 694.37 Tm (ornamentais.aspx. Acesso em: 12 jun. 2026.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 672.19 Tm (EMBRAPA. Sistema Gasoso de Controle de Irrigacao - Irrigas. Brasilia: Empresa Brasileira) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 658.02 Tm (de Pesquisa Agropecuaria, 2026. Disponivel em: https://www.embrapa.br/busca-de-solucoes-) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 643.84 Tm (tecnologicas/-/produto-servico/572/sistema-gasoso-de-controle-de-irrigacao---irrigas.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 629.67 Tm (Acesso em: 12 jun. 2026.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 607.49 Tm (ESPRESSIF SYSTEMS. ESP32 Series Datasheet: 2.4 GHz Wi-Fi + Bluetooth + Bluetooth LE SoC.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 593.32 Tm (Version 5.2. Shanghai: Espressif Systems, 2025. Disponivel em:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 579.14 Tm (https://documentation.espressif.com/esp32_datasheet_en.pdf. Acesso em: 12 jun. 2026.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 556.97 Tm (FAO. Water for sustainable food and agriculture. Rome: Food and Agriculture Organization) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 542.79 Tm (of the United Nations, 2017. Disponivel em:) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 528.62 Tm (https://openknowledge.fao.org/items/0a27a4a7-6e5c-4e9f-9a10-93db09441230. Acesso em: 12) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 514.44 Tm (jun. 2026.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 492.27 Tm (UNESCO. United Nations World Water Development Report 2024: water for prosperity and) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 478.09 Tm (peace. Paris: UNESCO, 2024. Disponivel em: https://www.unesco.org/reports/wwdr/en/2024.) Tj ET
+BT /F1 10.50 Tf 1 0 0 1 56.00 463.92 Tm (Acesso em: 12 jun. 2026.) Tj ET
+BT /F1 8.50 Tf 1 0 0 1 292.64 28.00 Tm (15) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 34 0 R >>
+endobj
+xref
+0 36
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000219 00000 n 
+0000000316 00000 n 
+0000000418 00000 n 
+0000000513 00000 n 
+0000001464 00000 n 
+0000001616 00000 n 
+0000002920 00000 n 
+0000003072 00000 n 
+0000004524 00000 n 
+0000004678 00000 n 
+0000010154 00000 n 
+0000010308 00000 n 
+0000016154 00000 n 
+0000016308 00000 n 
+0000020343 00000 n 
+0000020497 00000 n 
+0000025390 00000 n 
+0000025544 00000 n 
+0000030919 00000 n 
+0000031073 00000 n 
+0000035908 00000 n 
+0000036062 00000 n 
+0000039925 00000 n 
+0000040079 00000 n 
+0000043987 00000 n 
+0000044141 00000 n 
+0000050172 00000 n 
+0000050326 00000 n 
+0000051971 00000 n 
+0000052125 00000 n 
+0000054717 00000 n 
+0000054871 00000 n 
+0000057143 00000 n 
+trailer
+<< /Size 36 /Root 1 0 R >>
+startxref
+57297
+%%EOF
